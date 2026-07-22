@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0A2A47;      /* page background */
+  --color-surface: #0F3155;   /* card / input backgrounds */
+  --color-border: #2A4F76;
+  --color-gold: #F7D618;      /* primary actions */
+  --color-muted: #5C7B9C;     /* placeholder / secondary text */
+  --color-body: #B9D3EA;      /* body text on navy */
+}
